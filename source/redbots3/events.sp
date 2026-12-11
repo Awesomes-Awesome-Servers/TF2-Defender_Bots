@@ -123,6 +123,10 @@ static void Event_MvmWaveBegin(Event event, const char[] name, bool dontBroadcas
 static void Event_PlayerTeam(Event event, const char[] name, bool dontBroadcast)
 {
 	int client = GetClientOfUserId(event.GetInt("userid"));
+	
+	if (!IsClientInGame(client))
+		return;
+	
 	TFTeam team = view_as<TFTeam>(event.GetInt("team"));
 	TFTeam oldTeam = view_as<TFTeam>(event.GetInt("oldteam"));
 	bool isDisconnect = event.GetBool("disconnect");
