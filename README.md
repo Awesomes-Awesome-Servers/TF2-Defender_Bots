@@ -9,7 +9,7 @@ TFBots that can play Mann vs Machine.
 - [[TF2] TF2Attributes](https://github.com/FlaminSarge/tf2attributes)
 - [[TF2] Econ Data](https://github.com/nosoop/SM-TFEconData)
 - [TF2 Utils](https://github.com/nosoop/SM-TFUtils)
-- [CBaseNPC](https://github.com/TF2-DMB/CBaseNPC)
+- [CBaseNPC](https://github.com/voided/CBaseNPC)
 - [Actions](https://forums.alliedmods.net/showthread.php?t=336374)
 - [REST in Pawn](https://github.com/ErikMinekus/sm-ripext)
 ## Compilation Only
